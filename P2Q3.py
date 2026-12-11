@@ -29,7 +29,7 @@ def extract_text(uploaded_file):
 
 # 2. Initialize open-source LLM via Groq
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model="openai/gpt-oss-120b",
     temperature=0,
     api_key=st.secrets["GROQ_API_KEY"]
 )
